@@ -2,4 +2,4 @@
 
 # Unsolved Problems
 
-# Strictness of definitions
+# [Definition problems](https://github.com/jonathanPoitz/pdrt-sandbox/wiki/SDRS-Definition-problems)
