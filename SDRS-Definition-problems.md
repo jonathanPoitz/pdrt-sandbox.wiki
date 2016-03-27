@@ -1,0 +1,12 @@
+1. Do all atomic discourse units (EDUs) of an SDRS have to be labeled directly? Does the definition of SDRSs include this? Asher and Lascarides say that they make use of the convention in their paper (and book). An alternative would be that DRSs can also be instantiated recursive conjunctions/negations of SDRSFormulae. What are the effects of this on the constraints of well-formedness and on the RFC?
+Strictly not labeling EDUs possibly introduces a lot of redundancies. One cannot refer to a DRS used more than once, but has to create it anew and use DRS equality functionality to see that they're equal. But still then, it could just be a DRS with same content but a distinct DU. This would make checking whether all EDUs are bound by a relation very difficult. 
+
+2. Should the recursive definition of SDRSFormulae be limited in some way? What would be a merit for allowing for conjunctions/negations of DRSs? First of all, these functionalities are already present on the DRT side. Why would one allow negation of DRS as part of an SDRSFormula? What would this mean? That the DU is nullified? And secondly, why would two DRSs be conjuncted? This would go against the rule/convention (?) that all DUs have to be part of a relation. My only intuition would be if DRSs signified a smaller unit than an entire DU, like a proposition. Then their conjunction could be something like a merge. But again, then it would make more sense to conjunct/merge them with DRT means.
+
+3. The definitions of SDRS by A&L leave underspecified whether LAST has to be an EDU. It is simply a discourse variable. ("LAST is a member of A (intuitively, this is the label of the content of the last clause that was added to the logical form)"). Does a non-EDU LAST (like a relation or even a recursive SDRSFormula) make any sense? This possibly depends on the size of smallest syntactical unit that is assumed (see 1b).
+
+4. What constraints beside the RFC hold for a discourse graph to be well-formed and where is that defined? For example, one can mess up the relations such that there is no unique supremum anymore which will probably cause that the graph is not fully connected. 
+
+5. Should the validity of the LAST label be checked? E.g. Cannot be on the left side of a relation?
+
+6. The definitions of SDRS/SDRSFormulae don't impose the obvious constraint that each embedded EDU needs to be part of at least one relation.
