@@ -4,3 +4,4 @@
 ## Discuss
 * Thesis title
 * Recursive SDRSFormulae
+* outscoping
