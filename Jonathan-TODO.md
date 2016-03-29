@@ -9,5 +9,6 @@
 	
 
 ## Implementation
-* implement DRS accessibility for SDRSs
+* implement DRS accessibility for SDRSs -> depends on definition of outscopes/RFC
 * Graph with labeled Edges
+* how to represent outscoping structure?
