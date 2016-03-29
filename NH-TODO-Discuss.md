@@ -5,3 +5,5 @@
 * Thesis title
 * Recursive SDRSFormulae
 * outscoping
+* One machine compiles, the other one doesn't. What can be the reason? Both freshly updated cabal and same files afaics
+![](http://imgur.com/78HUtVT)
