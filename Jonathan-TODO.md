@@ -18,5 +18,5 @@
 * checking variable pureness of entire SDRS
 * remove bool from buildOutscopeMap
 * infix notation -> elem, union
-* namespace
 * indentation
+* Checking of valid Realtion label somewhere highlevel
