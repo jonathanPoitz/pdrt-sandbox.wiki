@@ -8,6 +8,7 @@
 > We do not want to do it in this way, because this would mean changing the entire DRT definition, and hence losing modularity. 
 
 * Horn paper, metalinguistic negation -> ex Mary didn't go to university because her parents didn't want her to but because she got pregnant
+* Put Pi_x macros in subscript (conflict with double math mode)
 	
 
 ## Implementation
