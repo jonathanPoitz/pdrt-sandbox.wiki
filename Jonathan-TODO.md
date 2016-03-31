@@ -17,3 +17,6 @@
 * check wellformedness of DRS by merging it with all acc. DRSs ad then running proper (bound) and pure (otiose) on it
 * checking variable pureness of entire SDRS
 * remove bool from buildOutscopeMap
+* infix notation -> elem, union
+* namespace
+* indentation
