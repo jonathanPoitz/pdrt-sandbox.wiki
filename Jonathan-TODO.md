@@ -6,6 +6,8 @@
 > Johan Bos defines SDRSs in Boxer in a different way; he actually treats SDRSs as being part of the DRT definition, thus obtaining recursiveness from there:
 > http://svn.ask.it.usyd.edu.au/trac/candc/wiki/SDRSs
 > We do not want to do it in this way, because this would mean changing the entire DRT definition, and hence losing modularity. 
+
+* Horn paper, metalinguistic negation -> ex Mary didn't go to university because her parents didn't want her to but because she got pregnant
 	
 
 ## Implementation
