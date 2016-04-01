@@ -22,6 +22,7 @@
 * indentation
 * Checking of valid Realtion label somewhere highlevel
 * remove expandrecursiveformula and check allsegmentsbound
+* understand scope of variables in subfunctions -> accessibleNodes()
 
 ## Misc
 * Make book pdf searchable using sth like [this](http://www.morethantechnical.com/2013/11/21/creating-a-searchable-pdf-with-opensource-tools-ghostscript-hocr2pdf-and-tesseract-ocr/)? Or problematic because of copyright?
