@@ -8,16 +8,8 @@
 
 > let a = Merge (_al07_2) (_al07_1)
 yields:
+![](http://i.imgur.com/Pk3p2IS.png)
 
-> ┌--------------┐
-> | x1  z  x2  y |
-> ├--------------┤
-> | eq(x1,x)     |
-> | meal(z)      |
-> | great(z)     |
-> | have(x1,z)   |
-> | John(x2)     |
-> | evening(y)   |
-> | great(y)     |
-> | have(x2,y)   |
-> └--------------┘
+> let b = Merge (_al07_1) (_al07_2)
+yields:
+![](http://i.imgur.com/v5mhb7S.png)
