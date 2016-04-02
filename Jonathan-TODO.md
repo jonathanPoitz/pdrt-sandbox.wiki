@@ -9,6 +9,7 @@
 
 * Horn paper, metalinguistic negation -> ex Mary didn't go to university because her parents didn't want her to but because she got pregnant
 * Put Pi_x macros in subscript (conflict with double math mode)
+* unmathmoded subscript
 	
 
 ## Implementation
