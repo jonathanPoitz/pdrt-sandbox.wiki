@@ -8,8 +8,10 @@
 
 `let a = Merge (_al07_2) (_al07_1)`
 yields:
-![](http://i.imgur.com/Pk3p2IS.png)
+![](http://i.imgur.com/MhA8xL7.png)
 
 `let b = Merge (_al07_1) (_al07_2)`
 yields:
-![](http://i.imgur.com/v5mhb7S.png)
+![](http://i.imgur.com/1WuMBFJ.png)
+
+The first one is problematic, because x is shown as free, but isProper returns True
