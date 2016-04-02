@@ -5,13 +5,7 @@
 * Show conflict? Having my SDRSTutorial loaded, I'm debugging my function which involved printing DRSs and merges thereof to the screen. Normal show works, but using `Debug normal_drs` or `Debug merged_drs` doesn't work, it says: `No instance for (Data.SDRS.Show.ShowableSDRS DRS)`
 * In a non-pattern-matching situation how can I easily get the fields of a data type without using extra methods and/or record syntax?
 * I don't understand the difference in merging behavior in these two situations:
-
-`let a = Merge (_al07_2) (_al07_1)`
-yields:
-![](http://i.imgur.com/MhA8xL7.png)
-
-`let b = Merge (_al07_1) (_al07_2)`
-yields:
-![](http://i.imgur.com/1WuMBFJ.png)
+1. ![](http://i.imgur.com/gHcSe9p.png)
+2. ![](http://i.imgur.com/LcmNtwE.png)
 
 The first one is problematic, because x is shown as free, but isProper returns True
