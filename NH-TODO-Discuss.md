@@ -6,10 +6,10 @@
 * In a non-pattern-matching situation how can I easily get the fields of a data type without using extra methods and/or record syntax?
 * I don't understand the difference in merging behavior in these two situations:
 
-> let a = Merge (_al07_2) (_al07_1)
+`let a = Merge (_al07_2) (_al07_1)`
 yields:
 ![](http://i.imgur.com/Pk3p2IS.png)
 
-> let b = Merge (_al07_1) (_al07_2)
+`let b = Merge (_al07_1) (_al07_2)`
 yields:
 ![](http://i.imgur.com/v5mhb7S.png)
