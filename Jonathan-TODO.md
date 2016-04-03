@@ -13,8 +13,6 @@
 	
 
 ## Implementation
-* Checking of valid Realtion label somewhere highlevel
-* remove expandrecursiveformula and check allsegmentsbound
 * understand scope of variables in subfunctions -> accessibleNodes()
 
 ## Misc
