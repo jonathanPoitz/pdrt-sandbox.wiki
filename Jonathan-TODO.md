@@ -13,7 +13,8 @@
 	
 
 ## Implementation
-* understand scope of variables in subfunctions -> accessibleNodes()
+* understand scope of variables in subfunctions -> 
+* RFC
 
 ## Misc
 * Make book pdf searchable using sth like [this](http://www.morethantechnical.com/2013/11/21/creating-a-searchable-pdf-with-opensource-tools-ghostscript-hocr2pdf-and-tesseract-ocr/)? Or problematic because of copyright?
