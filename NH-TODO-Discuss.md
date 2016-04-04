@@ -8,3 +8,6 @@
   1. ![](http://i.imgur.com/gHcSe9p.png)
   2. ![](http://i.imgur.com/LcmNtwE.png)
 The first one is problematic, because x is shown as free, but isProper returns True
+* module structure
+* Recursive defintion of SDRSFormulas?
+* constraints on last node?
