@@ -14,9 +14,7 @@
 
 ## Implementation
 * understand scope of variables in subfunctions
-* continue RFC
 * make module structure better. properties -> relation checking -> discourse Graph
-* simplify accessible nodes
 
 ## Misc
 * Make book pdf searchable using sth like [this](http://www.morethantechnical.com/2013/11/21/creating-a-searchable-pdf-with-opensource-tools-ghostscript-hocr2pdf-and-tesseract-ocr/)? Or problematic because of copyright?
