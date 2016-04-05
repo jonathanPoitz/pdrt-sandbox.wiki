@@ -25,3 +25,6 @@
 * include relations in datatype along with strucutural/crd_sub information
 * rewrite allREaltioinsValid with function getting label
 * accessibleNodes change to get SDRS instead of dgraph -> rewrite with order
+* last node checks
+* adding a new DRS to SDRS
+* lambda, lexical semantics "because"
