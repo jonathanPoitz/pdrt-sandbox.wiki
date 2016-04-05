@@ -15,20 +15,17 @@
 ## Implementation
 * understand scope of variables in subfunctions
 * make module structure better. properties -> relation checking -> discourse Graph
-
-## Misc
-* Make book pdf searchable using sth like [this](http://www.morethantechnical.com/2013/11/21/creating-a-searchable-pdf-with-opensource-tools-ghostscript-hocr2pdf-and-tesseract-ocr/)? Or problematic because of copyright?
-
-* rf of SDRS instead of DGraph
 * Merge in order of highest to lowest
 * rename sdrs pureness
 * include relations in datatype along with strucutural/crd_sub information
 * rewrite allREaltioinsValid with function getting label
-* accessibleNodes change to get SDRS instead of dgraph -> rewrite with order
+* accessibleNodes rewrite with order
 * last node checks
 * adding a new DRS to SDRS
 * given two DRSs and a rel between them, create SDRS
 * lambda, lexical semantics "because" -> rf, checks
-
 * write out definition problems
-* accessibility properties diff between acc and rf. "i'm not veg bc i love animals but 
+* accessibility properties diff between acc and rf
+
+## Misc
+* Make book pdf searchable using sth like [this](http://www.morethantechnical.com/2013/11/21/creating-a-searchable-pdf-with-opensource-tools-ghostscript-hocr2pdf-and-tesseract-ocr/)? Or problematic because of copyright?
