@@ -27,4 +27,8 @@
 * accessibleNodes change to get SDRS instead of dgraph -> rewrite with order
 * last node checks
 * adding a new DRS to SDRS
-* lambda, lexical semantics "because"
+* given two DRSs and a rel between them, create SDRS
+* lambda, lexical semantics "because" -> rf, checks
+
+* write out definition problems
+* accessibility properties diff between acc and rf. "i'm not veg bc i love animals but 
