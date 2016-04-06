@@ -14,6 +14,7 @@
 * write out definition problems	
 
 ## Implementation
+* CUR: fix isProper/isPure. Merging works in ghci, why not for method? check which things merge which dont
 * understand scope of variables in subfunctions
 * make module structure better. properties -> relation checking -> discourse Graph
 * Merge in order of highest to lowest
