@@ -14,15 +14,9 @@
 * write out definition problems	
 
 ## Implementation
-* CUR: fix isProper/isPure. Merging works in ghci, why not for method? check which things merge which dont. I now used flip. should work with it. but doesn't
 * understand scope of variables in subfunctions
 * make module structure better. properties -> relation checking -> discourse Graph
-* Merge in order of highest to lowest
-* rename sdrs pureness
 * include relations in datatype along with strucutural/crd_sub information
-* rewrite allREaltioinsValid with function getting label
-* accessibleNodes rewrite with order
-* last node checks
 * adding a new DRS to SDRS
 * given two DRSs and a rel between them, create SDRS
 * lambda, lexical semantics "because" -> rf, checks
