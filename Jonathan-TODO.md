@@ -1,6 +1,5 @@
 ## Writing
 * find examples for sdrs-formula "not” (definition 2 thesis) -> section 4.8 book
-* circle LAST in discourse Graph
 * mention implementation difference with boxer?
 
 > Johan Bos defines SDRSs in Boxer in a different way; he actually treats SDRSs as being part of the DRT definition, thus obtaining recursiveness from there:
