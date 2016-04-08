@@ -17,11 +17,8 @@
 * understand scope of variables in subfunctions
 * make module structure better. properties -> relation checking -> discourse Graph
 * include relations in datatype along with strucutural/crd_sub information
-* adding a new DRS to SDRS
-* given two DRSs and a rel between them, create SDRS
 * lambda, lexical semantics "because" -> rf, checks
 * accessibility properties diff between acc and rf
-* relations as smart data structure in DAtatype
 * put structural constraints in RF
 
 ## Misc
