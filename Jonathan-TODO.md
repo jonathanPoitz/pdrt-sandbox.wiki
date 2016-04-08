@@ -22,6 +22,7 @@
 * lambda, lexical semantics "because" -> rf, checks
 * accessibility properties diff between acc and rf
 * relations as smart data structure in DAtatype
+* put structural constraints in RF
 
 ## Misc
 * Make book pdf searchable using sth like [this](http://www.morethantechnical.com/2013/11/21/creating-a-searchable-pdf-with-opensource-tools-ghostscript-hocr2pdf-and-tesseract-ocr/)? Or problematic because of copyright?
