@@ -13,3 +13,14 @@
 * The following example from Afantenos&Asher10 gives an example of a case where a complex constituent that is on the RF is used in a new subordinating relation. They say further that this part of the RFC was not part of the AL03 book ![](http://i.imgur.com/S9vVrm6.png). I don't see why. Doesn't the RFC only talk about what nodes are available and not which kinds of relations can link to it?
 * adding a new DRS to SDRS -> how to account for negation? I currently am able to add a new disVar that labels the new relation as well as conjunct a relation to an existing relation if it is outscoped by the same label (i.e., if it shares at least one variable (I think that this is the condition for conjunction)). Is this correct the way I do it? If so, how do we add negated relations to the SDRS? This also sort of depends on seeing a couple of examples for that.
 * when equating two SDRSs, I might want to allow for different discourse variables and order thereof if structurally and DRS-internally are the same. This doesn't exist for DRSs, right?
+* Building of an SDRS: Can something like this exist
+* Building of an SDRS: I'm not quite understanding the details of the topic constraint and of adding crdRels to a graph. If a Narration or Continuation relation is added to a node, what happens above it? I can imagine three scenarios: 
+  * John had a great evening. He had a great meal. He won a dancing competition. *Here 2+3 clearly elaborate 1 and share a topic*, see \[1\]
+  * John had a great evening. He had a great meal. The next morning, he had stomach cramps. *Here only 2 elaborates 1, but 2+3 still share a topic, how would this be represented?* -> see \[2\]
+  * John had a great evening. He had a great meal. The next morning, he slept in. *Here only 2 elaborates 1 and 2+3 don't share a topic. I suppose it still is a Narration, right, just one with a very weak topic coherence? If not, what other relation could fit?* -> see \[0\]
+
+\[0\]: ![](http://i.imgur.com/27lQKLZ.png)
+
+\[1\]: ![](http://i.imgur.com/EBWUFu1.png)
+
+\[2\]: ![](http://i.imgur.com/OXZJNGg.png)
