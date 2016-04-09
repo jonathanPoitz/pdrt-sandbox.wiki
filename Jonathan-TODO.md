@@ -20,7 +20,7 @@
 * lambda, lexical semantics "because" -> rf, checks
 * accessibility properties diff between acc and rf
 * put structural constraints in RF
-* When a new DRS is added, sometimes outscopings change (presumably because relations previously linking to simple statements then link to complex statements). implement this!
+* When a new DRS is added, sometimes outscopings change (presumably because relations previously linking to simple statements then link to complex statements). understand how coordinating relations and narration/continuation especially behave when it comes to being added a graph (new node or not, topic constraint or not?)
 * think about what harm would need for show of SDRS using outscopings
 
 ## Misc
