@@ -11,6 +11,7 @@
 * unmathmoded subscript
 * SDRSs in tex, if two labeled DRSs are side by side in an SDRS, the second label has a bigger font. wtf?
 * write out definition problems	
+* tikz force draw edges horizontally, even in tree mode
 
 ## Implementation
 * understand scope of variables in subfunctions
