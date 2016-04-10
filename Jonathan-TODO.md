@@ -18,7 +18,10 @@
 * lambda, lexical semantics "because" -> rf, checks
 * accessibility properties diff between acc and rf
 * put structural constraints in RF
-* addDRS: When a new DRS is added, sometimes outscopings change (presumably because relations previously linking to simple statements then link to complex statements). understand how coordinating relations and narration/continuation especially behave when it comes to being added a graph (new node or not, topic constraint or not?), test addDRS with the adding of multiple edges at once
+* addDRS:
+  * When a new DRS is added, sometimes outscopings change (presumably because relations previously linking to simple  statements then link to complex statements). understand how coordinating relations and narration/continuation especially behave when it comes to being added a graph (new node or not, topic constraint or not?),
+  * test addDRS with the adding of multiple edges at once
+  * think about how to compute the next available disVar for a new element in an SDRS. Theoretically, the disVars don't have to be a sequence of ints without holes, it just coincidentally will be if constructed using buildFromDRSs and addDRS. 
 * think about what harm would need for show of SDRS using outscopings
 
 ## Misc
