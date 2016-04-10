@@ -23,6 +23,7 @@
   * test addDRS with the adding of multiple edges at once
   * think about how to compute the next available disVar for a new element in an SDRS. Theoretically, the disVars don't have to be a sequence of ints without holes, it just coincidentally will be if constructed using buildFromDRSs and addDRS. 
 * think about what harm would need for show of SDRS using outscopings
+* change relLabels to take SDRS -> adapt in usages, possibly problematic in some cases
 
 ## Misc
 * Make book pdf searchable using sth like [this](http://www.morethantechnical.com/2013/11/21/creating-a-searchable-pdf-with-opensource-tools-ghostscript-hocr2pdf-and-tesseract-ocr/)? Or problematic because of copyright?
