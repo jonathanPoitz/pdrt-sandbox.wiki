@@ -24,3 +24,5 @@
 \[1\]: ![](http://i.imgur.com/EBWUFu1.png)
 
 \[2\]: ![](http://i.imgur.com/OXZJNGg.png)
+
+* Function for normalization of SDRS labels?
