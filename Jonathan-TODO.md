@@ -10,6 +10,7 @@
 * SDRSs in tex, if two labeled DRSs are side by side in an SDRS, the second label has a bigger font. wtf?
 * write out definition problems	
 * tikz force draw edges horizontally, even in tree mode
+* make sure discourse variable, speech act discourse referent, label, key, node are understood to be synonyms
 
 ## Implementation
 * understand scope of variables in subfunctions
