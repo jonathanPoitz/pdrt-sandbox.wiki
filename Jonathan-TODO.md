@@ -23,6 +23,10 @@
   * When a new DRS is added, sometimes outscopings change (presumably because relations previously linking to simple  statements then link to complex statements). understand how coordinating relations and narration/continuation especially behave when it comes to being added a graph (new node or not, topic constraint or not?),
   * test addDRS with the adding of multiple edges at once
   * think about how to compute the next available disVar for a new element in an SDRS. Theoretically, the disVars don't have to be a sequence of ints without holes, it just coincidentally will be if constructed using buildFromDRSs and addDRS. 
+  * entailment of relations. Does the user need to pass these along or do we add them for him?
+    * Elabortation entails \Downarrow. Idk if this needs to be put in the SDRS as a relation, but in the example that they work through on paper 227, it doesn't.
+    * Background entails FBP (which entails \Downarrow)
+    * Explanation doesn't. So if we have a Narration subordinated by an Explanation relation, we have to put an extra node (not the right arg of Explanation (as we can do it with Elab))?
 * think about what harm would need for show of SDRS using outscopings
 * change relLabels to take SDRS -> adapt in usages, possibly problematic in some cases
 * should discourse graph in case of conjuncted outscopings keep all pairs of outscopings or should it only hold the set of outscoped labels? I.e., in the al07 sdrs should 6 outscope {2,5,7} (which loses the order of nodes, which however can be reconstructed from the underlying relations) or should it be [2,5,2,7] (which seems a bit clumsy, but should be quite robust, given that there are always pairs of nodes that are outscoped) or should I make the data structure more complex with something like [[2,5],[2,7]]?
@@ -37,7 +41,9 @@
 * Horn paper, metalinguistic negation -> ex Mary didn't go to university because her parents didn't want her to but because she got pregnant
 
 ### Thoughts on accessible nodes from a given DisVar in a given SDRS
-I still haven't totally grasped that. Let's take the standard SDRS from AL07 as an example. If we take the graph and look for the nodes that are accessible from pi_5 then from looking at the graph, it seems obvious that it can only be pi_2, pi_6, pi_1 and pi_0. But how come pi_2-4 are not accessible even though, a) the occur before pi_5 in the discourse and b) at least pi_4 would seem accessible from pi_5 when looking at the text. Intuitively, it would be possible to refer to, say, cheese from pi_4. But since pi_5 doesn't do that but instead continues the narration started in pi_2, then maybe pi_4 indeed isn't accessible. But then _accessibility_ sounds a bit misleading since per se all the RF of the graph before adding pi_5 was available to pi_5, but then isn't anymore? 
+I still haven't totally grasped that. Let's take the standard SDRS from AL07 as an example. If we take the graph and look for the nodes that are accessible from pi_5 then from looking at the graph, it seems obvious that it can only be pi_2, pi_6, pi_1 and pi_0. But how come pi_2-4 are not accessible even though, a) the occur before pi_5 in the discourse and b) at least pi_4 would seem accessible from pi_5 when looking at the text. Intuitively, it would be possible to refer to, say, cheese from pi_4. But since pi_5 doesn't do that but instead continues the narration started in pi_2, then maybe pi_4 indeed isn't accessible. But then _accessibility_ sounds a bit misleading since per se all the RF of the graph before adding pi_5 was available to pi_5, but then isn't anymore?
+
+Yes, indeed, I read that somewhere in the book (somewhere in the attachment chapter) or maybe in an afantenos paper
 
 ### Checks when adding new edge to new DRS
 What should we allow?
