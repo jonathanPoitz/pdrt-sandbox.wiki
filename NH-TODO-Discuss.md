@@ -25,4 +25,5 @@
 
 \[2\]: ![](http://i.imgur.com/OXZJNGg.png)
 
-* Function for normalization of SDRS labels?
+* Normalization:
+  * When building up an SDRS, it will be impossible to make sure that all DRSs are assigned the numbers 0 -- n and all CDUs n+1 -- m. Thus, a normalization achieving that would be clumsy in my opinion. One other idea is to give CDUs other kind of labels than EDUs (similar to how it's done in the book, there they get π', π'', etc. while EDUs are enumerated πs. If we stick to Integers as labels, this will be hard to achieve (we could use negative numbers for all CDUs, but is that nice?). However, the alternative, namely to use strings or sth like that as keys and discourse variables will make certain functions that work with keys more difficult.
