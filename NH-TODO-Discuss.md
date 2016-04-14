@@ -28,3 +28,23 @@
   * When building up an SDRS, it will be impossible to make sure that all DRSs are assigned the numbers 0 -- n and all CDUs n+1 -- m. Thus, a normalization achieving that would be clumsy in my opinion. One other idea is to give CDUs other kind of labels than EDUs (similar to how it's done in the book, there they get π', π'', etc. while EDUs are enumerated πs. If we stick to Integers as labels, this will be hard to achieve (we could use negative numbers for all CDUs, but is that nice?). However, the alternative, namely to use strings or sth like that as keys and discourse variables will make certain functions that work with keys more difficult.
 * How to go about implementing a function that checks the RFC adherence of an SDRS
 * What is meant by "dynamically"? ![](http://i.imgur.com/B6Tcgg6.png)
+* DRS lambda structures. In DRSTutorial.hs you give the following example:
+
+`exampleDRSLambda1 x = DRS [] [Rel (DRSRel "happy") [x]]`
+
+which you then apply on _harm_:
+
+`exampleDRSLambda1 (DRSRef "harm")`
+
+, so if I understand correctly, here _harm_ is a proper name? But so far, we formalized proper names as predicates, didn't we? Is there a convention about this?
+Also, how would we pass a normal variable along? Wouldn't this then need to be displayed in the universe of the DRS? 
+
+`exampleDRSLambda1c x = DRS [] [Rel (DRSRel "happy") [x], Rel (DRSRel "man") [x]]`
+
+`exampleDRSLambda1d = exampleDRSLambda1c (DRSRef "x")`
+
+`Debug exampleDRSLambda1d` yields `DRS [] [Rel (DRSRel "happy") [DRSRef "x"],Rel (DRSRel "man") [DRSRef "x"]]`
+
+* I believe the following line in DRS/Show.hs in the function _showDRSDebug_ is a typo: `showDRSDebug (LambdaDRS l) = "LambdaPDRS" ++ " "  ++ show l`
+
+* I don't quite understand the type `LambdaDRS`. First I thought its only there for purposes of showing. But then I saw that it is also matched against in functions. Is that only for completeness' sake?
