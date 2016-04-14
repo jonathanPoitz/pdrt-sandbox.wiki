@@ -28,8 +28,9 @@
     * Background entails FBP (which entails \Downarrow)
     * Explanation doesn't. So if we have a Narration subordinated by an Explanation relation, we have to put an extra node (not the right arg of Explanation (as we can do it with Elab))?
 * think about what harm would need for show of SDRS using outscopings
+
 * change relLabels to take SDRS -> adapt in usages, possibly problematic in some cases
-* should discourse graph in case of conjuncted outscopings keep all pairs of outscopings or should it only hold the set of outscoped labels? I.e., in the al07 sdrs should 6 outscope {2,5,7} (which loses the order of nodes, which however can be reconstructed from the underlying relations) or should it be [2,5,2,7] (which seems a bit clumsy, but should be quite robust, given that there are always pairs of nodes that are outscoped) or should I make the data structure more complex with something like [[2,5],[2,7]]?
+* should discourse graph in case of conjuncted outscopings keep all pairs of outscopings or should it only hold the set of outscoped labels? I.e., in the al07 sdrs should 6 outscope `{2,5,7}` (which loses the order of nodes, which however can be reconstructed from the underlying relations) or should it be `[2,5,2,7]` (which seems a bit clumsy, but should be quite robust, given that there are always pairs of nodes that are outscoped) or should I make the data structure more complex with something like `[[2,5],[2,7]]`?
 * does discourse graph outscope negated node?
 * definition 15 book -> antecedents to anaphora
 
