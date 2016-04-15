@@ -30,7 +30,6 @@
 * think about what harm would need for show of SDRS using outscopings
 
 * change relLabels to take SDRS -> adapt in usages, possibly problematic in some cases
-* should discourse graph in case of conjuncted outscopings keep all pairs of outscopings or should it only hold the set of outscoped labels? I.e., in the al07 sdrs should 6 outscope `{2,5,7}` (which loses the order of nodes, which however can be reconstructed from the underlying relations) or should it be `[2,5,2,7]` (which seems a bit clumsy, but should be quite robust, given that there are always pairs of nodes that are outscoped) or should I make the data structure more complex with something like `[[2,5],[2,7]]`?
 * does discourse graph outscope negated node?
 * definition 15 book -> antecedents to anaphora
 
@@ -45,17 +44,6 @@
 I still haven't totally grasped that. Let's take the standard SDRS from AL07 as an example. If we take the graph and look for the nodes that are accessible from pi_5 then from looking at the graph, it seems obvious that it can only be pi_2, pi_6, pi_1 and pi_0. But how come pi_2-4 are not accessible even though, a) the occur before pi_5 in the discourse and b) at least pi_4 would seem accessible from pi_5 when looking at the text. Intuitively, it would be possible to refer to, say, cheese from pi_4. But since pi_5 doesn't do that but instead continues the narration started in pi_2, then maybe pi_4 indeed isn't accessible. But then _accessibility_ sounds a bit misleading since per se all the RF of the graph before adding pi_5 was available to pi_5, but then isn't anymore?
 
 Yes, indeed, I read that somewhere in the book (somewhere in the attachment chapter) or maybe in an afantenos paper
-
-### Checks when adding new edge to new DRS
-What should we allow?
-* Adding to node that's not on the RF. In theory yes, but this can have repercussions on the graph structure and its Show. For example, given CrdRel(1,2), how would you show the (RFC-non-compliant) CrdRel(1,3)?
-* Adding to node that is not part of a relation. In theory weird b/c means that the node is not connected to the discourse graph.
-* Adding to node that is neither part of a relation nor is an actual node (Segment). Also for example negative discourse variables
-
-* If target node in SDRS is not part of a relation (not felicitous): create new label that labels the new relation? Or throw an error because we're trying to attach to something that itself is not linked to the graph?
-* If target node needs topic constraint (Narration, Continuation, ?Background?) 
-* Target node is part of one relation only AND node is on left side of a relation AND relation is subordinating: conjunct new relation to existing relations
-* Target node is part of one relation only AND node is on left side of a relation AND relation is coordinating AND has topic constraint: 
 
 ### Felicity questions:
 * Can a discourse variable be part of relations that are outscoped by more than one discourse variable? I don't think it can.
