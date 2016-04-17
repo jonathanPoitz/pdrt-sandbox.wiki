@@ -58,4 +58,8 @@ exampleDRSLambda1d = exampleDRSLambda1c (DRSRef "x")
 Debug exampleDRSLambda1d` yields `DRS [] [Rel (DRSRel "happy") [DRSRef "x"],Rel (DRSRel "man") [DRSRef "x"]]
 ```
 
-* I don't quite understand the type `LambdaDRS`. First I thought its only there for purposes of showing. But then I saw that it is also matched against in functions. Is that only for completeness' sake?
+* I don't quite understand the type `LambdaDRS`. First I thought its only there for purposes of showing. But then I saw that it is also matched against in functions. So it is only for completeness' sake, right?
+
+* Unresolved Structures in SDRT -- what structures make sense and what needs to be implemented for them?
+  * An SDRS lacking one (or more?) SDRSFormulae? This could make sense for adding a new DRS to the SDRS but leave it unattached since it needs to wait for another DRS to build all relations (see example for Contrast book p. 153)
+  * _because_: would be an SDRS lacking two DRSs. `sdrs_because d1 d2 = buildFromDRSs d1 "Explanation" d2`
