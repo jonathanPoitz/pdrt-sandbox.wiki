@@ -32,6 +32,7 @@
 * change relLabels to take SDRS -> adapt in usages, possibly problematic in some cases
 * does discourse graph outscope negated node?
 * definition 15 book -> antecedents to anaphora
+* continue debugging String to SDRS parsing
 
 ## Misc
 * Make book pdf searchable using sth like [this](http://www.morethantechnical.com/2013/11/21/creating-a-searchable-pdf-with-opensource-tools-ghostscript-hocr2pdf-and-tesseract-ocr/)? Or problematic because of copyright?
