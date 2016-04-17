@@ -63,3 +63,4 @@ Debug exampleDRSLambda1d` yields `DRS [] [Rel (DRSRel "happy") [DRSRef "x"],Rel 
 * Unresolved Structures in SDRT -- what structures make sense and what needs to be implemented for them?
   * An SDRS lacking one (or more?) SDRSFormulae? This could make sense for adding a new DRS to the SDRS but leave it unattached since it needs to wait for another DRS to build all relations (see example for Contrast book p. 153)
   * _because_: would be an SDRS lacking two DRSs. `sdrs_because d1 d2 = buildFromDRSs d1 "Explanation" d2`
+* I started writing a String.hs module similar to yours. There I encountered the question whether we are allowing empty SDRSs, as something like `SDRS M.empty -1`?
