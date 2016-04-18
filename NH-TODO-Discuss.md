@@ -7,8 +7,8 @@
 * Noortje said: "DRS merge is not commutative, since variables can only become bound in one direction: variables in the left argument can bind those in the right argument", but how come then the following works:
    ![](http://i.imgur.com/HBFuwKC.png)
 * Discuss the data structures for relations in DataType.hs
-* addDRS
-  * What input should throw an error which shouldn't?
+* Building an SDRS by adding a new DRS to an existing SDRS
+  * What input should throw an error and what shouldn't?
     * Adding to non-RF node? Yes, but this could make Show much more complex (given CrdRel(1,2), how would you show the (RFC-non-compliant) CrdRel(1,3), CrdRel(1,4) ...?
     * Node number that is to be attached to (i.e. if we have `SDRS [0: Relation "bla" 1 2, 1: Segment drs1, 2: Segment drs2]` and add a new DRS `drs3` with `addDRS drs3 (3, "Narration")` or `addDRS drs3 (4, "Narration")` which will yield either `4: Relation "bla" 3 3` or `4: Relation "bla" 3 4`. Both problematic.). Also, what about negative numbers?
     * How to add a negated relation to SDRS? Something along the lines of `sdrsfullal07_to4_comp = addDRS sdrsfullal07_to3 _al07_4 [(3, "not Narration")]`
@@ -34,12 +34,12 @@ _al07_3 = DRS [DRSRef "x2", DRSRef "r"]
 I don't see why. Doesn't the RFC only talk about what nodes are available and not which kinds of relations can link to it?
 * isomorph
   * I'm checking the structural and DRS-internal equivalence of two SDRSs, does something like this also exist on the DRS level? I.e., checking if two DRSs are alpha-equivalent instead of equal?
-  * When comparing two And SDRSFormulae, I'm running into the problem where I have to check which SDRSFormula labels I have to compare to each other (they might have different labels and a different order within the And -> 2 5 7 vs. 20 7 5 if 2 is renamed to 20
+  * When comparing two And SDRSFormulae, I'm running into the problem where I have to check which SDRSFormula labels I have to compare to each other (they might have different labels and a different order within the And -> 2 5 7 vs. 20 7 5 if 2 is renamed to 20)
   * should discourse graph in case of conjuncted outscopings keep all pairs of outscopings or should it only hold the set of outscoped labels? I.e., in the al07 sdrs should 6 outscope `{2,5,7}` (which loses the order of nodes, which however can be reconstructed from the underlying relations) or should it be `[2,5,2,7]` (which seems a bit clumsy, but should be quite robust, given that there are always pairs of nodes that are outscoped) or should I make the data structure more complex with something like `[[2,5],[2,7]]`?
 
 ***
 
-* Normalization:
+* Normalization of SDRS labels (SDRS don't impose constraints on the labels that are assigned. It can be 0,1,2, but also 39, -5, 1. Also it doesn't say that if you have two Segments 1 and 2, that 1 occurs before 2. These are just unstated conventions to make SDRSs more readable. But they can much differently if constructed by hand. It could make sense to be able to normalize these nodes to always yield a sequence of integers above zero that doesn't have holes. Also for the function checking for isomorphism (see above or in code), such a function would be useful (see comparison of recursive SDRSFormulas)).:
   * When building up an SDRS, it will be impossible to make sure that all DRSs are assigned the numbers 0 -- n and all CDUs n+1 -- m. Thus, a normalization achieving that would be clumsy in my opinion. One other idea is to give CDUs other kind of labels than EDUs (similar to how it's done in the book, there they get π', π'', etc. while EDUs are enumerated πs. If we stick to Integers as labels, this will be hard to achieve (we could use negative numbers for all CDUs, but is that nice?). However, the alternative, namely to use strings or sth like that as keys and discourse variables will make certain functions that work with keys more difficult.
 * How to go about implementing a function that checks the RFC adherence of an SDRS
 * What is meant by "dynamically"? ![](http://i.imgur.com/B6Tcgg6.png)
