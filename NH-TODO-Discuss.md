@@ -1,7 +1,6 @@
 ## TODO
 * highlight last label in an SDRS
-* Change the following line in DRS/Show.hs in the function _showDRSDebug_ is a typo: `showDRSDebug (LambdaDRS l) = "LambdaPDRS" ++ " "  ++ show l` to `"LambdaDRS"`
-
+* Typo in the following line in DRS/Show.hs in the function _showDRSDebug_: `showDRSDebug (LambdaDRS l) = "LambdaPDRS" ++ " "  ++ show l` to `"LambdaDRS"`
 
 ## Discuss
 * Feedback from Asher re: recursive defintion of SDRSFormulas? Annodis data? Examples for negated SDRSFormulae?
