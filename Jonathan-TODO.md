@@ -60,3 +60,4 @@ Yes, indeed, I read that somewhere in the book (somewhere in the attachment chap
   * recursive def of sdrs formula -> examples
   * examples of negation
   * where does negation come from or from lex semantics
+* relation data type. work on it further. current problem is that discourse graph wants empty relations for its outscopings. how to handle that? should the graph carry labels or relations? is relations, then I need to check how to make sure the checks like isStructured dont fail (bc of not existing property)
