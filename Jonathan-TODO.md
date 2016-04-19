@@ -48,3 +48,15 @@ Yes, indeed, I read that somewhere in the book (somewhere in the attachment chap
 
 ### Felicity questions:
 * Can a discourse variable be part of relations that are outscoped by more than one discourse variable? I don't think it can.
+
+### 19.4.
+* Relations in separate datatype
+* validLast -> is it on RF? this would also account for checking for left arg of relation
+* addDRS
+  * only to RF. if user wants to add to nonRF, then he can either write it himself or we later provide an unorthodox adding method
+  * add to node number -> maxKey + 1
+* merge sdrss in Data.SDRS.Merge req alpha conversion
+* email asher
+  * recursive def of sdrs formula -> examples
+  * examples of negation
+  * where does negation come from or from lex semantics
