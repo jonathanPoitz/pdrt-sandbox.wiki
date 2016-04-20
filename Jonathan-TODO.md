@@ -13,13 +13,7 @@
 * make sure discourse variable, speech act discourse referent, label, key, node are understood to be synonyms
 
 ## Implementation
-* understand scope of variables in subfunctions
 * make module structure better. properties -> relation checking -> discourse Graph
-* include relations in datatype along with strucutural/crd_sub information
-* lambda, lexical semantics "because" -> rf, checks
-* accessibility properties diff between acc and rf
-* put structural constraints in RF
-* addDRS:
   * When a new DRS is added, sometimes outscopings change (presumably because relations previously linking to simple  statements then link to complex statements). understand how coordinating relations and narration/continuation especially behave when it comes to being added a graph (new node or not, topic constraint or not?),
   * test addDRS with the adding of multiple edges at once
   * think about how to compute the next available disVar for a new element in an SDRS. Theoretically, the disVars don't have to be a sequence of ints without holes, it just coincidentally will be if constructed using buildFromDRSs and addDRS. 
@@ -27,7 +21,15 @@
     * Elabortation entails \Downarrow. Idk if this needs to be put in the SDRS as a relation, but in the example that they work through on paper 227, it doesn't.
     * Background entails FBP (which entails \Downarrow)
     * Explanation doesn't. So if we have a Narration subordinated by an Explanation relation, we have to put an extra node (not the right arg of Explanation (as we can do it with Elab))?
+  * I'm not quite understanding the details of the topic constraint and of adding crdRels to a graph. If a Narration or Continuation relation is added to a node, it has to find a common topic node with the first argument of the relation. But what happens with all other CrdRels? Also, something to consider is that Elaboration entails \Downarrow, but other subRels don't. 
+    * John had a great evening. He had a great meal. He won a dancing competition. Here 2+3 clearly elaborate 1 and share a topic  
+   ![](http://i.imgur.com/27lQKLZ.png)  
+    * John had a great evening. He had a great meal. The next morning, he had stomach cramps. Here only 2 elaborates 1, but 2+3 still share a topic, how would this be represented?  
+   ![](http://i.imgur.com/EBWUFu1.png)  
+    * John had a great evening. He had a great meal. The next morning, he slept in. Here only 2 elaborates 1 and 2+3 don't share a topic. I suppose it still is a Narration, right, just one with a very weak topic coherence? If not, what other relation could fit?  
+   ![](http://i.imgur.com/OXZJNGg.png)
 * think about what harm would need for show of SDRS using outscopings
+* How to go about implementing a function that checks the RFC adherence of an SDRS
 
 * change relLabels to take SDRS -> adapt in usages, possibly problematic in some cases
 * does discourse graph outscope negated node?
