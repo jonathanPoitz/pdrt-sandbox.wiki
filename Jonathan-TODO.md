@@ -44,3 +44,6 @@
 * Elaboration entails \Downarrow. Idk if this needs to be put in the SDRS as a relation, but in the example that they work through on paper 227, it doesn't.
 * Background entails FBP (which entails \Downarrow)
 * Explanation doesn't. So if we have a Narration subordinated by an Explanation relation, we have to put an extra node (not the right arg of Explanation (as we can do it with Elab))?
+
+### alpha conversion
+* if the user does nonsense by giving an alpha conversion list that effectively merges segments (if an existing segment label is used translated into another segment label) -> that would be allowed, right?
