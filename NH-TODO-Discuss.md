@@ -35,7 +35,7 @@ Debug exampleDRSLambda1d` yields `DRS [] [Rel (DRSRel "happy") [DRSRef "x"],Rel 
 * Structural isomorphism
   * Checking for structural isomorphism could be started by simply comparing the two maps. If they have different number of entries, result is False directly. If false, this could be refined. If it has different number of Segments -> False, same for Relation/And ... Would I want to do these pre-checks in order to entirely avoid the conversionMap building and the alpha conversion process?
   * Build conversion map from SDRS1 to SDRS2. This involves building the discourse Graphs for both SDRSs and iterating through them in parallel from root to last leaf. But then I only add a mapping if the relations and the structure is identical. So once I encountered a relation that's not identical, I would be able to stop the building of the conversion map. But since that's not the point in this function, I would simply skip this node pair and move on to the next one, right? But this would then also mean that I wouldn't expand the graph on the end node that was reached with different relations, so  basically it is aborting the building of the conversion map in some sense. Also DRS equivalence won't be taken into account here, right? So the conversion map of `1 --Result--> 2` and `3 --Result--> 4` with 1 being different to 3 and 2 to 4 would still be `{1:3,2:4}` despite the DRS inequality?
-* Pseudo code for adding a new relation to an SDRS (terminology: _target node_ (dv1): node that relation is to be attached to, _attaching node_ (dv2): new DRS).
+* Pseudo code for adding a new relation to an SDRS (terminology: _target node_: node that relation is to be attached to, _attaching node_: new DRS).
 ```haskell
 if -- target node is on RF
 then 
