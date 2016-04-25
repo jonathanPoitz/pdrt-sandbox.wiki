@@ -5,14 +5,11 @@
 ## Discuss
 * Noortje said: "DRS merge is not commutative, since variables can only become bound in one direction: variables in the left argument can bind those in the right argument", but how come then the following works:
    ![](http://i.imgur.com/HBFuwKC.png)
-***
 
 * RF
   * The following example from Afantenos&Asher10 gives an example of a case where a complex constituent that is on the RF is used in a new subordinating relation. They say further that this part of the RFC was not part of the AL03 book ![](http://i.imgur.com/S9vVrm6.png).  
 I don't see why. Doesn't the RFC only talk about what nodes are available and not which kinds of relations can link to it?
   * should discourse graph in case of conjuncted outscopings keep all pairs of outscopings or should it only hold the set of outscoped labels? I.e., in the al07 sdrs should 6 outscope the set `{2,5,7}` (which loses the order of nodes, which however can be reconstructed from the underlying relations) or should it be the list `[2,5,2,7]` (which seems a bit clumsy, but should be quite robust, given that there are always pairs of nodes that are outscoped) or should I make the data structure more complex with something like `[[2,5],[2,7]]`?
-
-***
 
 * DRS lambda structures. In DRSTutorial.hs you give the following example:
 
