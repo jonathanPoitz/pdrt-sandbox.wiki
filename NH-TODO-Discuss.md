@@ -1,6 +1,5 @@
 ## TODO
 * highlight last label in an SDRS
-* Typo in the following line in DRS/Show.hs in the function _showDRSDebug_: `showDRSDebug (LambdaDRS l) = "LambdaPDRS" ++ " "  ++ show l` to `"LambdaDRS"`
 
 ## Discuss
 * Noortje said: "DRS merge is not commutative, since variables can only become bound in one direction: variables in the left argument can bind those in the right argument", but how come then the following works:
@@ -32,6 +31,7 @@ Debug exampleDRSLambda1d` yields `DRS [] [Rel (DRSRel "happy") [DRSRef "x"],Rel 
   * An SDRS lacking one (or more?) SDRSFormulae? This could make sense for adding a new DRS to the SDRS but leave it unattached since it needs to wait for another DRS to build all relations (see example for Contrast book p. 153)
   * _because_: would be an SDRS lacking two DRSs. `sdrs_because d1 d2 = buildFromDRSs d1 "Explanation" d2`
 * I started writing a String.hs module similar to yours. There I encountered the question whether we are allowing empty SDRSs, as something like `SDRS M.empty -1`?
+* When merging two SDRSs, the target node needs to be on the RF of the SDRS. But what properties does the attaching node from the second SDRS need to exhibit? E.g. can it be 2 in the following graph? 1 ---Result---> 2?
 
 ### Structural isomorphism
 I'm not sure checking structural isomorphism the way you suggested works best in my implementation. For alpha conversion, I'm iterating through the map of the SDRS and I replace each occurrence of a DisVar with its counterpart in the conversion map if it is present. If not, I'll leave it as it is.
