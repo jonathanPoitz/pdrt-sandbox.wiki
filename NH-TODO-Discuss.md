@@ -3,6 +3,7 @@
 * show SDRS box using outscopings using discourse graph of SDRS. Discuss: Should we display crdRels side by side and subRels below each other? Also, what SDRSs should this method fail with? E.g. two root nodes (one node not attached)
 
 ## Discuss
+* Asher contact. Do you guys know Alex Lascarides personally, if so we could also try to contact her.
 * Noortje said: "DRS merge is not commutative, since variables can only become bound in one direction: variables in the left argument can bind those in the right argument", but how come then the following works:
    ![](http://i.imgur.com/HBFuwKC.png)
 
@@ -29,7 +30,7 @@ Debug exampleDRSLambda1d` yields `DRS [] [Rel (DRSRel "happy") [DRSRef "x"],Rel 
   * An SDRS lacking one (or more?) SDRSFormulae? This could make sense for adding a new DRS to the SDRS but leave it unattached since it needs to wait for another DRS to build all relations (see example for Contrast book p. 153)
   * _because_: would be an SDRS lacking two DRSs. `sdrs_because d1 d2 = buildFromDRSs d1 "Explanation" d2`
 * I started writing a String.hs module similar to yours. There I encountered the question whether we are allowing empty SDRSs, as something like `SDRS M.empty -1`?
-* When merging two SDRSs, the target node needs to be on the RF of the SDRS. But what properties does the attaching node from the second SDRS need to exhibit? E.g. can it be 2 in the following graph? 1 ---Result---> 2? Alternatively, it might be logic to only allow merging at the root nodes?
+* When merging two SDRSs, the target node needs to be on the RF of the SDRS. But what properties does the attaching node from the second SDRS need to exhibit? E.g. can it be 2 in the following graph? 1 ---Result---> 2? Alternatively, it might be logic to only allow merging at the root nodes? I haven't found any support for or against this in the book, but it would make sense and make our lives easier
 
 * Structural isomorphism
   * Checking for structural isomorphism could be started by simply comparing the two maps. If they have different number of entries, result is False directly. If false, this could be refined. If it has different number of Segments -> False, same for Relation/And ... Would I want to do these pre-checks in order to entirely avoid the conversionMap building and the alpha conversion process?
