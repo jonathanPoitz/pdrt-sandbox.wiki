@@ -47,3 +47,6 @@
 
 ### alpha conversion
 * if the user does nonsense by giving an alpha conversion list that effectively merges segments (if an existing segment label is used translated into another segment label) -> that would be allowed, right?
+
+### RF
+The following example from Afantenos&Asher10 gives an example of a case where a complex constituent that is on the RF is used in a new subordinating relation. They say further that this part of the RFC was not part of the AL03 book ![](http://i.imgur.com/S9vVrm6.png).  
