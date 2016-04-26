@@ -13,17 +13,13 @@
 * make sure discourse variable, speech act discourse referent, label, key, node are understood to be synonyms
 
 ## Implementation
-* make module structure better. properties -> relation checking -> discourse Graph
+* debug string parsing, implement And/Not
 * think about what harm would need for show of SDRS using outscopings
 * How to go about implementing a function that checks the RFC adherence of an SDRS
 * change relLabels to take SDRS -> adapt in usages, possibly problematic in some cases
-* continue debugging String to SDRS parsing
 * validLast -> is it on RF (this would take care of left arg of relation)? Currently it inherently always is on RF
 * addDRS
-  * only to RF
-* merge sdrss in Data.SDRS.Merge req alpha conversion
-* alpha conversion
-* rewrite normalize/isomorph to use alpha conversion
+* merge sdrss in Data.SDRS.Merge req alpha conversion, only merge at root nodes
 
 ## Misc
 * Make book pdf searchable using sth like [this](http://www.morethantechnical.com/2013/11/21/creating-a-searchable-pdf-with-opensource-tools-ghostscript-hocr2pdf-and-tesseract-ocr/)? Or problematic because of copyright?
