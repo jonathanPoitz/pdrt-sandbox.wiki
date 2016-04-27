@@ -19,7 +19,7 @@
 * change relLabels to take SDRS -> adapt in usages, possibly problematic in some cases
 * validLast -> is it on RF (this would take care of left arg of relation)? Currently it inherently always is on RF
 * addDRS
-* merge sdrss in Data.SDRS.Merge req alpha conversion, only merge at root nodes
+* merge sdrss in Data.SDRS.Merge -> figure out prechecks
 
 ## Misc
 * Make book pdf searchable using sth like [this](http://www.morethantechnical.com/2013/11/21/creating-a-searchable-pdf-with-opensource-tools-ghostscript-hocr2pdf-and-tesseract-ocr/)? Or problematic because of copyright?
