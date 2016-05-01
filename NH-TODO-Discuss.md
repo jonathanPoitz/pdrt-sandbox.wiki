@@ -26,3 +26,6 @@ else error = "Cannot add to node that's not on the RF"
 ```
 
 * Could there be situations where one wants to add a new segment to a complex statement, but the complex node doesn't exist yet? I.e. something like: ![](http://i.imgur.com/qPwHxLz.png) (Attaching to `[2,3]`) Cause that would be complicated for the `addDRS` method since one has to specify the node that one wants to attach to. 
+
+### Thoughts on sensible isomorphism constraints
+* I do not currently see a 
