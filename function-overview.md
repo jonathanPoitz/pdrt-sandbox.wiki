@@ -1,11 +1,11 @@
 ### Data structures
-data SDRSRelation = SDRSRelation {...}|Outscopes
-data RelType = Crd|Sub
-type DisVar = Int
-type Label = String
-data SDRSFormula = Segment {...}|Relation {...}|And {...}|Not {...}
-data SDRS = SDRS {...}
-type DGraph = M.Map DisVar [(DisVar, SDRSRelation)]
+* data SDRSRelation = SDRSRelation {...}|Outscopes
+* data RelType = Crd|Sub
+* type DisVar = Int
+* type Label = String
+* data SDRSFormula = Segment {...}|Relation {...}|And {...}|Not {...}
+* data SDRS = SDRS {...}
+* type DGraph = M.Map DisVar [(DisVar, SDRSRelation)]
 
 ************************************************************************************
 
