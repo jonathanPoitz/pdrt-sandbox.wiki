@@ -14,12 +14,10 @@
 
 ## Implementation
 * debug string parsing, implement And/Not
-* think about what harm would need for show of SDRS using outscopings
 * How to go about implementing a function that checks the RFC adherence of an SDRS
-* change relLabels to take SDRS -> adapt in usages, possibly problematic in some cases
-* validLast -> is it on RF (this would take care of left arg of relation)? Currently it inherently always is on RF
+* interaction validLast/root/rf
 * addDRS
-* merge sdrss in Data.SDRS.Merge -> figure out prechecks
+* merge -> figure out prechecks
 
 ## Misc
 * Make book pdf searchable using sth like [this](http://www.morethantechnical.com/2013/11/21/creating-a-searchable-pdf-with-opensource-tools-ghostscript-hocr2pdf-and-tesseract-ocr/)? Or problematic because of copyright?
@@ -46,8 +44,3 @@
 
 ### RF
 The following example from Afantenos&Asher10 gives an example of a case where a complex constituent that is on the RF is used in a new subordinating relation. They say further that this part of the RFC was not part of the AL03 book ![](http://i.imgur.com/S9vVrm6.png).  
-
-### Lambda
-* Unresolved Structures in SDRT -- what structures make sense and what needs to be implemented for them?
-  * An SDRS lacking one (or more?) SDRSFormulae? This could make sense for adding a new DRS to the SDRS but leave it unattached since it needs to wait for another DRS to build all relations (see example for Contrast book p. 153)
-  * _because_: would be an SDRS lacking two DRSs. `sdrs_because d1 d2 = buildFromDRSs d1 "Explanation" d2`
