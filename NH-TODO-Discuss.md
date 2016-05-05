@@ -35,3 +35,5 @@ else error = "Cannot add to node that's not on the RF"
 I would prefer version 2 since it comes with no apparent drawbacks compared to version 3, but offers more flexibility for (very possible differences in DRSRef naming)
 
 * Afantenos and Asher paper -> Factoring?
+
+* merge to non-RF node, what should be returned? (currently, I merge the two SDRSs without establishing a relation between them. This behavior is in line with addDRS where in the non-RF case the new DRS is added to the SDRS without the desired relation)
