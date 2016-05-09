@@ -46,3 +46,8 @@
 ### RF
 The following example from Afantenos&Asher10 gives an example of a case where a complex constituent that is on the RF is used in a new subordinating relation. They say further that this part of the RFC was not part of the AL03 book ![](http://i.imgur.com/S9vVrm6.png).
 
+* addDRS sdrsfullal07_to4 _al07_5 [(2,relationFromLabel "Narration"),(2,relationFromLabel "Contrast")]
+* root node !! 0
+* sdrsAlphaConvert for DRSRefs
+* DRSRef renaming for addDRS, buildSDRSFromDRSs, sdrsMerge
+* rf extention later
