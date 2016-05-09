@@ -51,3 +51,4 @@ The following example from Afantenos&Asher10 gives an example of a case where a 
 * sdrsAlphaConvert for DRSRefs
 * DRSRef renaming for addDRS, buildSDRSFromDRSs, sdrsMerge
 * rf extention later
+* singleton SDRS
