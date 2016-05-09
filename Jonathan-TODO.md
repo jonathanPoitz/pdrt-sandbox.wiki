@@ -52,3 +52,4 @@ The following example from Afantenos&Asher10 gives an example of a case where a 
 * DRSRef renaming for addDRS, buildSDRSFromDRSs, sdrsMerge
 * rf extention later
 * singleton SDRS
+* drs alpha convert. only convert if bound, only convert overlapping vars in second drs 
