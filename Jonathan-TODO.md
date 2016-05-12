@@ -53,3 +53,12 @@ The following example from Afantenos&Asher10 gives an example of a case where a 
 * rf extention later
 * singleton SDRS
 * drs alpha convert. only convert if bound, only convert overlapping vars in second drs 
+
+* merge to non-RF node, what should be returned? (currently, I merge the two SDRSs without establishing a relation between them. This behavior is in line with addDRS where in the non-RF case the new DRS is added to the SDRS without the desired relation) -> return sdrs without established relation
+
+* The book gives examples of SDRSs only consisting of one Segment. This doesn't in theory clash with the SDRS definitions since even though it says that all segments need to be part of a relation, relations are binary and thus a single segment cannot be part of a relation. Should we adopt that notion instead of bootstrapping SDRSs by the combination of two DRSs? It does seem cleaner to me. -> yes
+
+* Afantenos and Asher paper -> Factoring?
+
+* Adding multiple relations at once. What if the relations are conflicting? I.e.
+  * sub vs. crd, e.g. narration and elaboration -> add both
