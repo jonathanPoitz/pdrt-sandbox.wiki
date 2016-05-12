@@ -32,12 +32,4 @@ else error = "Cannot add to node that's not on the RF"
 
 I would prefer version 2 since it comes with no apparent drawbacks compared to version 3, but offers more flexibility for (very possible differences in DRSRef naming)
 
-* Afantenos and Asher paper -> Factoring?
-
-* merge to non-RF node, what should be returned? (currently, I merge the two SDRSs without establishing a relation between them. This behavior is in line with addDRS where in the non-RF case the new DRS is added to the SDRS without the desired relation)
-
-* The book gives examples of SDRSs only consisting of one Segment. This doesn't in theory clash with the SDRS definitions since even though it says that all segments need to be part of a relation, relations are binary and thus a single segment cannot be part of a relation. Should we adopt that notion instead of bootstrapping SDRSs by the combination of two DRSs? It does seem cleaner to me.
-
-* Adding multiple relations at once. What if the relations are conflicting? I.e.
-  * identical, e.g. narration and narration
-  * sub vs. crd, e.g. narration and elaboration
+* adding a relation to the SDRS that already exists, add it nonetheless or skip it?
