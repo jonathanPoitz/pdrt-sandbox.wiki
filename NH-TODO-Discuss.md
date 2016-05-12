@@ -25,11 +25,11 @@ then
 else error = "Cannot add to node that's not on the RF"
 ```
 
+* adding a relation to the SDRS that already exists, add it nonetheless or skip it?
+
 ### Thoughts on sensible isomorphism constraints
 1. structural isomorphism: Tree structure and relations must be identical, DU labels can be different, DRS contents can be different: I do not currently see a reason for implementing this. An application like authorship attribution would not profit from something like this since we only get a boolean as return. One would need to Implement a function calculating the similarity of two discourse structures in terms of their structural isomorphism which is out of scope for this thesis.
 * full isomorphism: Tree structure and relations must be identical, DU labels can differ, DRSs must be alpha-equivalent. Depends on the implementation of an alpha-equivalence method of two DRSs.
 * sdrs isomorphism: Tree structure and relations must be identical, DU labels can differ, DRSs must be identical. The stricter version of above full isomorphism, two structures are only isomorphic if the DRSs are equal. 
 
 I would prefer version 2 since it comes with no apparent drawbacks compared to version 3, but offers more flexibility for (very possible differences in DRSRef naming)
-
-* adding a relation to the SDRS that already exists, add it nonetheless or skip it?
