@@ -62,3 +62,5 @@ The following example from Afantenos&Asher10 gives an example of a case where a 
 
 * Adding multiple relations at once. What if the relations are conflicting? I.e.
   * sub vs. crd, e.g. narration and elaboration -> add both
+
+* Background requires topic? (p 219)
