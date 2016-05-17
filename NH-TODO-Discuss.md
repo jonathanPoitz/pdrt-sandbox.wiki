@@ -42,3 +42,8 @@ else error = "Cannot add to node that's not on the RF"
 * sdrs isomorphism: Tree structure and relations must be identical, DU labels can differ, DRSs must be identical. The stricter version of above full isomorphism, two structures are only isomorphic if the DRSs are equal. 
 
 I would prefer version 2 since it comes with no apparent drawbacks compared to version 3, but offers more flexibility for (very possible differences in DRSRef naming)
+
+* Currently, only local binding, not taking acc. DRS into account. Reuse renameSubDRS with adjusted gd
+* Given an SDRS, implement drsBoundRef, drsFreeRefs
+* DRSRef alpha conversion only for acc. DRS (curr. i'm collecting all DRSs from the SDRS)
+* to rename a DRSRef, use DRS.Variables.increase
