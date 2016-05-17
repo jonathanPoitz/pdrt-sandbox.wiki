@@ -25,7 +25,7 @@ then
 else error = "Cannot add to node that's not on the RF"
 ```
 
-* adding a relation to the SDRS that already exists, add it nonetheless or skip it?
+* adding a relation to the SDRS that already exists, add it nonetheless or skip it? -> add it
 
 * Would this discourse graph be right for the following example discourse:
   * Peter had a bad evening
