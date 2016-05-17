@@ -47,3 +47,4 @@ I would prefer version 2 since it comes with no apparent drawbacks compared to v
 * Given an SDRS, implement drsBoundRef, drsFreeRefs
 * DRSRef alpha conversion only for acc. DRS (curr. i'm collecting all DRSs from the SDRS)
 * to rename a DRSRef, use DRS.Variables.increase
+* Adding multiple relations to SDRS, change updateRelations to work on SDRS. possibly write function that takes one relation and then write another one which works on lists
