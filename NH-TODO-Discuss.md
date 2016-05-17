@@ -32,7 +32,9 @@ else error = "Cannot add to node that's not on the RF"
   * His dinner was bad.
   * The next morning he got stomach cramps.
   * He went to the doctor.  
-  ![](http://i.imgur.com/Pw2Zzki.jpg?2)  
+  ![](http://i.imgur.com/Pw2Zzki.jpg?2)
+
+* Order of relation adding when adding multiple relations at once
 
 ### Thoughts on sensible isomorphism constraints
 1. structural isomorphism: Tree structure and relations must be identical, DU labels can be different, DRS contents can be different: I do not currently see a reason for implementing this. An application like authorship attribution would not profit from something like this since we only get a boolean as return. One would need to Implement a function calculating the similarity of two discourse structures in terms of their structural isomorphism which is out of scope for this thesis.
