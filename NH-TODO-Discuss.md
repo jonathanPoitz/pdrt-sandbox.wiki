@@ -52,5 +52,6 @@ I would prefer version 2 since it comes with no apparent drawbacks compared to v
 * Adding multiple relations to SDRS, change updateRelations to work on SDRS. possibly write function that takes one relation and then write another one which works on lists
 
 ----
+
 * can there ever be more than one new outscopes when adding for example two Narration relations?
-* accessible nodes -> itself as well?
+* module structure -> relation module? if so, where to put relation data type?
