@@ -4,6 +4,7 @@
 * DRS alpha-equivalence
 * export DRS.LambdaCalculus.renameSubDRS
 * export DRS.Variables.increase
+* change @d@ in line 28 Binding.hs to @r@
 
 ## Discuss
 ```haskell
