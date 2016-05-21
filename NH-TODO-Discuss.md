@@ -46,7 +46,7 @@ else error = "Cannot add to node that's not on the RF"
 
 I would prefer version 2 since it comes with no apparent drawbacks compared to version 3, but offers more flexibility for (very possible differences in DRSRef naming)
 
-* Given an SDRS, implement drsBoundRef, drsFreeRefs
+* Given an SDRS, implement drsBoundRef
 * possibly write function that takes one relation and then write another one which works on lists
 
 ----
