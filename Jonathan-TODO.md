@@ -11,6 +11,7 @@
 * write out definition problems	
 * tikz force draw edges horizontally, even in tree mode
 * make sure discourse variable, speech act discourse referent, label, key, node are understood to be synonyms
+* introduce abbreviation for Asher & Lascarides 2003, something like A&L03
 
 ## Implementation
 * debug string parsing, implement And/Not
