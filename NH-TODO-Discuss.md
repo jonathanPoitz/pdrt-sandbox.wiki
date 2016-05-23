@@ -53,3 +53,4 @@ I would prefer version 2 since it comes with no apparent drawbacks compared to v
 
 * can there ever be more than one new outscopes when adding for example two Narration relations?
 * module structure -> relation module? if so, where to put relation data type?
+* when writing about the implementation, I often fall into past tense. Right or should it be present?
