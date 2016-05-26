@@ -46,12 +46,6 @@ else error = "Cannot add to node that's not on the RF"
 
 I would prefer version 2 since it comes with no apparent drawbacks compared to version 3, but offers more flexibility for (very possible differences in DRSRef naming)
 
-* Given an SDRS, implement drsBoundRef
-* possibly write function that takes one relation and then write another one which works on lists
-
 ----
 
-* can there ever be more than one new outscopes when adding for example two Narration relations?
-* module structure -> relation module? if so, where to put relation data type?
-* when writing about the implementation, I often fall into past tense. Right or should it be present?
-* decide on struc_Isomorph version
+* Say we add a DRS to an SDRS that has an overlapping DRSRef "x1", we thus alpha convert the DRSRef in the new DRS. For this process we only take accessible DRSs and their DRSRefs into account. If there is a DRS with DRSRef "x2" already in the SDRS that however is not accessible to the newly attached DRS, then this doesn't matter right?
