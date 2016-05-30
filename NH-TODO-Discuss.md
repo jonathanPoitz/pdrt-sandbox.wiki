@@ -50,3 +50,5 @@ I would prefer version 2 since it comes with no apparent drawbacks compared to v
 
 * Say we add a DRS to an SDRS that has an overlapping DRSRef "x1", we thus alpha convert the DRSRef in the new DRS. For this process we only take accessible DRSs and their DRSRefs into account. If there is a DRS with DRSRef "x2" already in the SDRS that however is not accessible to the newly attached DRS, then this doesn't matter right?
 * DRT Merge. Did you define it the way you implemented it or did previous work do that? (re: variable binding)
+* Do we need another meeting with Prof Pinkal?
+* Decisions on open Asher questions
