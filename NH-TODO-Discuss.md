@@ -53,3 +53,4 @@ I would prefer version 2 since it comes with no apparent drawbacks compared to v
 * Do we need another meeting with Prof Pinkal?
 * Decisions on open Asher questions -> Segments in recursive SDRSFormulae
 * sdrsDRSRefAlphaConvert -> do we need this? What usecase would there be? I find alphaConvDRS much more usesful currently.
+* Basil example, pi1 also accessible?
