@@ -54,3 +54,7 @@ I would prefer version 2 since it comes with no apparent drawbacks compared to v
 * Decisions on open Asher questions -> Segments in recursive SDRSFormulae
 * sdrsDRSRefAlphaConvert -> do we need this? What usecase would there be? I find alphaConvDRS much more usesful currently.
 * Basil example, pi1 also accessible?
+
+-----
+
+* topic, what about the following example: "Peter had a great meal. He then went to see a theatre play. He enjoyed his evening a lot." There 3 would be the topic for Narration(1,2), so Topic(3,1_2). But this is problematic. Up to now, relations always went from an existing node to a new node. But the topic relation is defined as ⇓(a,b) meaning a is a topic for b. In the above example, the topic occurs after their subparts (otherwise it would be easy elaboration/narration). So how do we deal with this? :(
