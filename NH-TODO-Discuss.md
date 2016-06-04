@@ -61,3 +61,6 @@ I would prefer version 2 since it comes with no apparent drawbacks compared to v
 * negation in composition. how do we implement it, if we implement it?
 * wellformedness of sdrs, implementation? quite important i would say
 * unresolved structures
+* relations
+  * sdrt in theory allow for n-ary relations, but then in the text say "From now on we'll restrict disocurse relation symbols to being binary", but in la07 they use the binary definition
+  * sdrt doesnt disallow self-referencing relations, does it? "If R is an (2-place) discourse relation symbol and pi1 and p2 are labels, then r(pi1, pi2) is an sdrs-formula.
