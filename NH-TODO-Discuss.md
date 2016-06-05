@@ -57,6 +57,7 @@ I would prefer version 2 since it comes with no apparent drawbacks compared to v
 
 -----
 
+* edu/cdu implementation, use it? -> book example for background/narration where topic is union of ind. drss?
 * topic, what about the following example: "Peter had a great meal. He then went to see a theatre play. He enjoyed his evening a lot." There 3 would be the topic for Narration(1,2), so Topic(3,1_2). But this is problematic. Up to now, relations always went from an existing node to a new node. But the topic relation is defined as ⇓(a,b) meaning a is a topic for b. In the above example, the topic occurs after their subparts (otherwise it would be easy elaboration/narration). So how do we deal with this? :(
 * negation in composition. how do we implement it, if we implement it?
 * wellformedness of sdrs, implementation? quite important i would say
@@ -66,3 +67,5 @@ I would prefer version 2 since it comes with no apparent drawbacks compared to v
   * sdrt doesnt disallow self-referencing relations, does it? "If R is an (2-place) discourse relation symbol and pi1 and p2 are labels, then r(pi1, pi2) is an sdrs-formula.
 * I've identified structural constraints on the discourse imporsed by Narration and Background (but what about Continuation btw?)
 * since sdrs merge doesn't seem to be part of the formalism, do we have to properly define it?
+* section 4:
+  * do i need to more properly explain how the discourse structure comes about?
