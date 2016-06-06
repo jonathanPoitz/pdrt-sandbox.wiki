@@ -71,3 +71,6 @@ I would prefer version 2 since it comes with no apparent drawbacks compared to v
   * do i need to more properly explain how the discourse structure comes about? (Succ, outscopes etc)
   * wellformedness of sdrs, implementation? I'd like some high level function that combines some checks and maybe a section within section 4 to talk about it
 * in tikz graphs, highlight last label? al didnt do that, but i'd like to
+* what do they mean?  
+![](http://i.imgur.com/46DMniE.png)  
+![](http://i.imgur.com/a9sB7oO.png)
