@@ -74,3 +74,4 @@ I would prefer version 2 since it comes with no apparent drawbacks compared to v
 * what do they mean?  
 ![](http://i.imgur.com/46DMniE.png)  
 ![](http://i.imgur.com/a9sB7oO.png)
+* check whether inferLast works as desired
