@@ -67,3 +67,8 @@ The following example from Afantenos&Asher10 gives an example of a case where a 
   * sub vs. crd, e.g. narration and elaboration -> add both
 
 * Background requires topic? (p 219)
+
+-----
+
+implementation todos:
+* negate sdrsformula at certain disvar in sdrs
